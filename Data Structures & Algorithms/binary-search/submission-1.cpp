@@ -1,0 +1,16 @@
+class Solution {
+public:
+    int search(vector<int>& nums, int target) {
+        int n = nums.size();
+        int i=0,j=n;
+        int mid;
+        while(i<j){
+            mid = (i+j)/2;
+            if(nums[mid]==target) return mid;
+            else if(nums[mid]>target) j--;
+            else i++;
+        }
+        return -1;
+        
+    }
+};
